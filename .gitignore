@@ -1,0 +1,33 @@
+Set-Content -Path .gitignore -Value @"
+# ==========================================
+# Root / Global Saves
+# ==========================================
+.DS_Store
+*.log
+.idea/
+.vscode/
+
+# ==========================================
+# Backend (Spring Boot / Maven) Settings
+# ==========================================
+auth-app-backend/target/
+auth-app-backend/pom.xml.tag
+auth-app-backend/pom.xml.releaseBackup
+auth-app-backend/pom.xml.next
+auth-app-backend/release.properties
+auth-app-backend/dependency-reduced-pom.xml
+auth-app-backend/build/
+
+# CRITICAL: Keep local configurations private
+auth-app-backend/src/main/resources/application-local.yaml
+auth-app-backend/.env
+
+# ==========================================
+# Frontend (Node / React / Vue) Settings
+# ==========================================
+auth-app-frontend/node_modules/
+auth-app-frontend/dist/
+auth-app-frontend/build/
+auth-app-frontend/.env
+auth-app-frontend/.env.local
+"@
